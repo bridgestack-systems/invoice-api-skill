@@ -1,0 +1,17 @@
+{
+  "skill": "Node.js",
+  "name": "invoice-api-skill",
+  "title": "Invoice Management REST API",
+  "description": "A production-ready Node.js REST API for invoice management with JWT authentication, company branding, and PDF generation. Features secure user registration, company profiles, and complete CRUD operations for invoices with automatic branding application.",
+  "tech_stack": [
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "JWT",
+    "bcrypt",
+    "PDFKit",
+    "Mongoose"
+  ],
+  "built_at": "2026-03-11T14:42:03.955027",
+  "built_by": "portfolio-agent"
+}
